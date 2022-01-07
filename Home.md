@@ -6,7 +6,7 @@ If we haven't gotten around to document what you were looking for, please make [
 
 ### Roofs
 
-* Roof
+* [Roof](https://github.com/plopyy/cubeplus/wiki/Roof/)
 * Roof border
 * Roof top
 * Roof top border
