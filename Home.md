@@ -18,14 +18,14 @@ If we haven't gotten around to document what you were looking for, please make [
 
 ### Support Beams
 
-* Beam
-* Single beam
-* Double beam
+* Beam (not centered)
+* Single beam (not centered)
+* Double beam (not centered)
 
 ### New forms
 
-* Pillar (Size: 1, 2, 4, 6 & 10)
-* Round Pillar (Size: 6, 8 & 12)
+* Pillar (Size: 1, 2, 4, 6 & 10) (centered)
+* Round Pillar (Size: 6, 8 & 12) (centered)
 * Arrow slit
 * Rounded arrow slit
 * Stairs 4steps
