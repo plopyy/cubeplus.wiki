@@ -21,12 +21,18 @@ If we haven't gotten around to document what you were looking for, please make [
 * Single beam (not centered)
 * Double beam (not centered)
 
-### New forms
+### Pillars
 
 * Pillar (Size: 1, 2, 4, 6 & 10) (centered)
 * Round Pillar (Size: 6, 8 & 12) (centered)
+
+### Arrow slits
+
 * Arrow slit
 * Rounded arrow slit
+
+### Stairs
+
 * Stairs 4steps
 * Stairs basic (enhanced vanilla stairs)
 
