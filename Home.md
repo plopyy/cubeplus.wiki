@@ -3,13 +3,13 @@
 Here you will find out about all the details on the features of this mod.<br/>
 If we haven't gotten around to document what you were looking for, please make [request](https://github.com/plopyy/cubeplus/pulls), i will update soon as possible !
 
-### [Roofs](https://github.com/plopyy/cubeplus/wiki/Roofs/)<br/>
+### [Roofs](https://github.com/plopyy/cubeplus/wiki/Roofs)<br/>
 * Roof
 * Roof border
 * Roof top
 * Roof top border
 
-### Windows<br/>
+### [Windows](https://github.com/plopyy/cubeplus/wiki/Windows)<br/>
 * Simple windows
 * Square windows
 
