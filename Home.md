@@ -3,43 +3,36 @@
 Here you will find out about all the details on the features of this mod.<br/>
 If we haven't gotten around to document what you were looking for, please make [request](https://github.com/plopyy/cubeplus/pulls), i will update soon as possible !
 
-### [Roofs](https://github.com/plopyy/cubeplus/wiki/Roofs/)
-
+### [Roofs](https://github.com/plopyy/cubeplus/wiki/Roofs/)<br/>
 * Roof
 * Roof border
 * Roof top
 * Roof top border
 
-### Windows
-
+### Windows<br/>
 * Simple windows
 * Square windows
 
-### Support Beams
-
+### Support Beams<br/>
 * Beam (not centered)
 * Single beam (not centered)
 * Double beam (not centered)
 
-### Pillars
-
+### Pillars<br/>
 * Pillar (Size: 1, 2, 4, 6 & 10) (centered)
 * Round Pillar (Size: 6, 8 & 12) (centered)
 
-### Arrow slits
-
+### Arrow slits<br/>
 * Arrow slit
 * Rounded arrow slit
 
-### Stairs
-
+### Stairs<br/>
 * Stairs 4steps
 * Stairs basic (enhanced vanilla stairs)
 
 ***
 
-### Materials used for new form & roof base
-
+### Materials used for new form & roof base<br/>
 * Andesite
 * Bricks
 * Cobblestone
