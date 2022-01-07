@@ -1,12 +1,11 @@
 ### Welcome to the Cube++ wiki !
 
-Here you will find out about all the details on the features of this mod.
-
+Here you will find out about all the details on the features of this mod.<br/>
 If we haven't gotten around to document what you were looking for, please make [request](https://github.com/plopyy/cubeplus/pulls), i will update soon as possible !
 
-### Roofs
+### [Roofs](https://github.com/plopyy/cubeplus/wiki/Roofs/)
 
-* [Roof](https://github.com/plopyy/cubeplus/wiki/Roof/)
+* Roof
 * Roof border
 * Roof top
 * Roof top border
