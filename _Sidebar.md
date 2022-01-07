@@ -1,8 +1,8 @@
 [Home](https://github.com/plopyy/cubeplus/wiki/Home/)
 
 ### Blocks
-&nbsp;&nbsp;&nbsp;&nbsp;[Roofs](https://github.com/plopyy/cubeplus/wiki/Roofs/)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;Windows<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Roofs](https://github.com/plopyy/cubeplus/wiki/Roofs)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Windows](https://github.com/plopyy/cubeplus/wiki/Windows)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;Support Beams<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;Pillars<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;Arrow slits<br/>
