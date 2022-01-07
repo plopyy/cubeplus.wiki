@@ -1,18 +1,47 @@
-### Visual
-Roof is like stairs, 3 forms, updated automatically from near blocks:
+## Visual
+&nbsp;&nbsp;&nbsp;&nbsp;Roof is like stairs, 3 forms, updated automatically from near blocks:<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;![](https://cdn.discordapp.com/attachments/251776290397487104/928982811996745788/unknown.png)
+&nbsp;&nbsp;&nbsp;&nbsp;![](https://cdn.discordapp.com/attachments/251776290397487104/929016507722248243/unknown.png)
 
-![](https://cdn.discordapp.com/attachments/251776290397487104/928982811996745788/unknown.png)
+## Roof kind
+### Top
+* Slates
+* Thatch
+* Tiles
 
-### Roof kind
+### Type
+* Roof
+* Roof border
+* Rooftop
+* Rooftop side
+* Rooftop border
 
-* Slates roof
-* Thatch roof
-* Tiles roof
+## Craft
 
-### Craft
+### Roof
+&nbsp;&nbsp;&nbsp;&nbsp;Slab can be change for thatch slab (from this mod) or polished blackstone bricks slab.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Any stairs 4steps can be used.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;**Crafting table:**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;![](https://i.imgur.com/fUbX3Tz.png)
 
-Slab can be change for thatch slab (from this mod) or polished blackstone bricks slab.
+### Roof border
+&nbsp;&nbsp;&nbsp;&nbsp;Block can be change for hay block (from this mod) or polished blackstone bricks.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;**Stonecutter:**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;![](https://i.imgur.com/lTwbspT.png)
 
-Any stairs 4steps can be used.
+### Rooftop
+&nbsp;&nbsp;&nbsp;&nbsp;Slab can be change for thatch slab (from this mod) or polished blackstone bricks slab.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;**Crafting table:**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;![](https://i.imgur.com/Moz9pNg.png)
 
-![](https://i.imgur.com/fUbX3Tz.png)
+### Rooftop side
+&nbsp;&nbsp;&nbsp;&nbsp;Slab can be change for thatch slab (from this mod) or polished blackstone bricks slab.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Any block of materials can be used.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;**Crafting table:**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;![](https://i.imgur.com/iIsdnDq.png)
+
+### Rooftop border
+&nbsp;&nbsp;&nbsp;&nbsp;Block can be change for hay block (from this mod) or polished blackstone bricks.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;**Stonecutter:**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;![](https://i.imgur.com/aVTplzQ.png)
+
