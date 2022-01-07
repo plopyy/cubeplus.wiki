@@ -1,5 +1,10 @@
 [Home](https://github.com/plopyy/cubeplus/wiki/Home/)
 
 ### Blocks
-&nbsp;&nbsp;&nbsp;&nbsp;[Roof](https://github.com/plopyy/cubeplus/wiki/Roof/)
-&nbsp;&nbsp;&nbsp;&nbsp;Roof Border
+&nbsp;&nbsp;&nbsp;&nbsp;[Roofs](https://github.com/plopyy/cubeplus/wiki/Roofs/)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Windows<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Support Beams<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Pillars<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Arrow slits<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Stairs 4steps<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Stairs basic<br/>
