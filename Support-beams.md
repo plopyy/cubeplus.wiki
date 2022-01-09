@@ -14,7 +14,7 @@
 
 * Can be inverted when it placed while sneaking.
 * Can be fill with water
-* Can be centered when use trowel on them
+* Can be centered when use [trowel](https://github.com/plopyy/cubeplus/wiki/trowel) on them
 
 ## Craft
 
