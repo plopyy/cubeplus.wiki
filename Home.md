@@ -37,4 +37,6 @@ If we haven't gotten around to document what you were looking for, please make [
 * All wood planks
 * Almost all type of metal
 
+***
+
 Thank you for playing, and stay tuned for all the new possibilities in future updates. We will be forever grateful for any bugs, enhancements and suggestions posted on the [Issue Tracker](https://github.com/plopyy/cubeplus/issues).
