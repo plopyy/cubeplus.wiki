@@ -36,7 +36,7 @@
 
 ### Rooftop side
 &nbsp;&nbsp;&nbsp;&nbsp;Slab can be change for thatch slab (from this mod) or polished blackstone bricks slab.<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;Any block of materials can be used.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Any block of [materials](https://github.com/plopyy/cubeplus/wiki/Materials) can be used.<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;**Crafting table:**<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;![](https://i.imgur.com/iIsdnDq.png)
 
