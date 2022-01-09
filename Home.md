@@ -13,7 +13,7 @@ If we haven't gotten around to document what you were looking for, please make [
 * Simple windows
 * Square windows
 
-### Support Beams<br/>
+### [Support Beams](https://github.com/plopyy/cubeplus/wiki/Support-beams)<br/>
 * Beam (not centered)
 * Single beam (not centered)
 * Double beam (not centered)
