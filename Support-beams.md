@@ -2,6 +2,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Support beams are wood only, but it add some cool support to your builds:<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;![](https://cdn.discordapp.com/attachments/251776290397487104/929658171516158012/unknown.png)
 &nbsp;&nbsp;&nbsp;&nbsp;![](https://i.imgur.com/tnNTCbG.png)
+&nbsp;&nbsp;&nbsp;&nbsp;![](https://cdn.discordapp.com/attachments/251776290397487104/929810287362732102/unknown.png)
 
 ## Beams kind
 
@@ -13,6 +14,7 @@
 
 * Can be inverted when it placed while sneaking.
 * Can be fill with water
+* Can be centered when use trowel on them
 
 ## Craft
 
