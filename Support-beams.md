@@ -11,7 +11,7 @@
 
 ## Features
 
-* Can be inverted when it place while sneaking.
+* Can be inverted when it placed while sneaking.
 * Can be fill with water
 
 ## Craft
