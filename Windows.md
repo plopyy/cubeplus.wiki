@@ -6,6 +6,10 @@
 * Simple
 * Square
 
+## Features
+
+* Can be horizontal when it placed while sneaking.
+
 ## Craft
 
 ### Window Frame
