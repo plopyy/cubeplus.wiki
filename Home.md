@@ -32,6 +32,11 @@ If we haven't gotten around to document what you were looking for, please make [
 
 ***
 
+### Items<br/>
+* [Trowel](https://github.com/plopyy/cubeplus/wiki/trowel)
+
+***
+
 ### [Materials](https://github.com/plopyy/cubeplus/wiki/materials) (used for new form & roof base)<br/>
 * Almost all type of rock
 * All wood planks
