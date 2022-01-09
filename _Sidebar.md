@@ -9,5 +9,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Stairs 4steps<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;Stairs basic<br/>
 
+### Items
+&nbsp;&nbsp;&nbsp;&nbsp;[Trowel](https://github.com/plopyy/cubeplus/wiki/Trowel)<br/>
+
 ### Materials
 &nbsp;&nbsp;&nbsp;&nbsp;[List of materials](https://github.com/plopyy/cubeplus/wiki/Materials)
