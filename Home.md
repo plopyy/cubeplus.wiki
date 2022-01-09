@@ -18,7 +18,7 @@ If we haven't gotten around to document what you were looking for, please make [
 * Single beam (not centered)
 * Double beam (not centered)
 
-### Pillars<br/>
+### [Pillars](https://github.com/plopyy/cubeplus/wiki/Pillars)<br/>
 * Pillar (Size: 1, 2, 4, 6 & 10) (centered)
 * Round Pillar (Size: 6, 8 & 12) (centered)
 
