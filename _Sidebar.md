@@ -10,4 +10,4 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Stairs basic<br/>
 
 ### Materials
-&nbsp;&nbsp;&nbsp;&nbsp;[List of material](https://github.com/plopyy/cubeplus/wiki/Materials)
+&nbsp;&nbsp;&nbsp;&nbsp;[List of materials](https://github.com/plopyy/cubeplus/wiki/Materials)
