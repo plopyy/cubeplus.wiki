@@ -9,6 +9,9 @@
 * Beam
 * Beam single
 * Beam double
+* Reinforced beam
+* Reinforced beam single
+* Reinforced beam double
 
 ## Features
 
