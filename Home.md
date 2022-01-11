@@ -14,9 +14,12 @@ If we haven't gotten around to document what you were looking for, please make [
 * Square windows
 
 ### [Support Beams](https://github.com/plopyy/cubeplus/wiki/Support-beams)<br/>
-* Beam (not centered)
-* Single beam (not centered)
-* Double beam (not centered)
+* Beam
+* Single beam
+* Double beam
+* Reinforced beam
+* Reinforced single beam
+* Reinforced double beam
 
 ### [Pillars](https://github.com/plopyy/cubeplus/wiki/Pillars)<br/>
 * Pillar (Size: 1, 2, 4, 6 & 10) (centered)
